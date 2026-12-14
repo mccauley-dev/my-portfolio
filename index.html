@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="logo">Claudel I. McCauley</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button id="theme-toggle" aria-label="Toggle Dark Mode">☀️ Light</button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+      <!-- Updated Hero Section with Profile Photo -->
+  <section class="hero">
+    <img src="profile.png" alt="Claudel I. McCauley" class="profile-pic" />
+    <h1>Hi, I'm <span class="highlight">Claudel I. McCauley</span></h1>
+    <p class="subtitle">
+      Computer Science Student &amp; Aspiring Game Engine &amp; Software Developer.
+    </p>
+    <a href="#projects" class="btn">Explore My Roadmap</a>
+  </section>
+
+
+  <!-- About Section -->
+  <section id="about" class="container">
+    <h2>About Me</h2>
+    <p>
+      I am currently building my software engineering skills from the ground up—starting
+      with web development and working toward custom 2D game engines, AI-powered learning
+      tools, and audio analysis apps.
+    </p>
+    <div class="skills">
+      <span>HTML5</span>
+      <span>CSS3</span>
+      <span>JavaScript</span>
+      <span>Java</span>
+      <span>Linux</span>
+      <span>Game Design</span>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="container">
+    <h2>Projects &amp; Roadmap</h2>
+
+    <!-- Category Filter Buttons -->
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="game">Game Dev</button>
+      <button class="filter-btn" data-filter="ai">AI &amp; EdTech</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+    </div>
+
+    <!-- Project Cards Grid -->
+    <div class="project-grid">
+      <article class="card" data-category="game" data-project="engine">
+        <span class="badge planned">Flagship Goal</span>
+        <h3>2D Fighting Game Engine</h3>
+        <p>
+          A custom cross-platform (PC &amp; Mobile) 2D fighting engine inspired by
+          Mortal Kombat and Street Fighter, featuring frame-accurate hitboxes and state machines.
+        </p>
+      </article>
+
+      <article class="card" data-category="ai" data-project="rap">
+        <span class="badge in-progress">In Planning</span>
+        <h3>Lyrical Rap &amp; Vocal Coach App</h3>
+        <p>
+          A mobile app that breaks down multisyllabic rhyme schemes, cadence, and vocal
+          techniques from artists like Eminem, Kendrick Lamar, Nas, and J. Cole.
+        </p>
+      </article>
+
+      <article class="card" data-category="ai" data-project="edtech">
+        <span class="badge planned">Upcoming</span>
+        <h3>Gamified Coding &amp; Language Suite</h3>
+        <p>
+          Interactive software designed to teach high-demand programming languages,
+          spoken languages, and advanced grammar in an engaging way.
+        </p>
+      </article>
+
+      <article class="card" data-category="web" data-project="portfolio">
+        <span class="badge live">Live</span>
+        <h3>Personal Developer Portfolio</h3>
+        <p>
+          A responsive portfolio built with HTML, CSS, and vanilla JavaScript to
+          document my coding journey and showcase completed builds.
+        </p>
+      </article>
+    </div>
+  </section>
+
+    <!-- Updated Contact Section with Interactive Form -->
+  <section id="contact" class="container">
+    <h2>Get In Touch</h2>
+    <p>Want to collaborate or follow my progress? Send a message below.</p>
+
+    <form id="contact-form" class="contact-form">
+      <input type="text" id="sender-name" placeholder="Your Name" required />
+      <input type="email" id="sender-email" placeholder="example@gmail.com" required />
+      <textarea id="sender-message" rows="4" placeholder="Your Message..." required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+      <p id="form-feedback" class="feedback"></p>
+    </form>
+
+    <div class="contact-links">
+      <a href="mailto:youremail@example.com" class="btn outline">Direct Email</a>
+      <a href="https://github.com" target="_blank" class="btn outline">GitHub</a>
+    </div>
+  </section>
+
+
+  <footer>
+    <p>&copy; <span id="year"></span> Claudel I. McCauley. Built from scratch.</p>
+  </footer>
+
+    <!-- Project Details Modal (Add right before <script src="script.js"></script>) -->
+    <dialog id="project-modal" class="modal">
+        <div class="modal-content">
+          <button id="close-modal" class="close-btn" aria-label="Close modal">&times;</button>
+          <span id="modal-badge" class="badge"></span>
+          <h3 id="modal-title"></h3>
+          <p id="modal-desc"></p>
+          <h4>Planned Tech Stack</h4>
+          <div id="modal-tech" class="skills"></div>
+          <h4>Key Milestones</h4>
+          <ul id="modal-milestones" class="milestone-list"></ul>
+        </div>
+      </dialog>
+    
+
+  <script src="script.js"></script>
+</body>
+</html>

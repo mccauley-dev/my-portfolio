@@ -73,7 +73,7 @@ const projectDetails = {
         "Implement dynamic hitbox, hurtbox, and collision priority system",
         "Design character state machines for combos, cancels, and special moves",
         "Add touch-screen virtual controls for mobile alongside PC gamepad support"
-      ]
+      ],
       liveUrl: "https://github.io"
     },
     rap: {

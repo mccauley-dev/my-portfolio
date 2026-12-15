@@ -233,9 +233,12 @@ body {
 }
 
 .btn.primary {
-  background: var(--surface);
+ /* background: var(--surface);
   color: #090d16;
-  box-shadow: 0 8px 20px var(--accent-glow);
+  box-shadow: 0 8px 20px var(--accent-glow);*/
+  background: var(--surface);
+  color: var(--text);
+  border: 2px solid var(--border);     
 }
 
 .btn.primary:hover {

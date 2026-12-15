@@ -205,8 +205,8 @@ body {
   object-fit: cover;
   border-radius: 20px;
   /* Soft edge dissolve so your photo melts seamlessly into any background */
-  -webkit-mask-image: radial-gradient(ellipse 72% 75% at 50% 45%, #000 58%, transparent 100%);
-  mask-image: radial-gradient(ellipse 72% 75% at 50% 45%, #000 58%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 72% 75% at 50% 45%, #181717 58%, transparent 100%);
+  mask-image: radial-gradient(ellipse 72% 75% at 50% 45%, #0c0c0c 58%, transparent 100%);
 }
 
 /*buttons hover*/
@@ -229,7 +229,7 @@ body {
 .btn.primary:hover,
 .btn.secondary:hover {
   transform: translateY(-2px);
-  background: linear-gradient(90deg, #a855f7 0%, #f43f5e 50%, #f59e0b 100%);
+  background: linear-gradient(90deg, #ae5cfc 0%, #f84b68 50%, #fca309 100%);
   color: #ffffff;
   border-color: transparent;
   box-shadow: 0 10px 24px rgba(244, 63, 94, 0.35);

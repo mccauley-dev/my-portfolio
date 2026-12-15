@@ -172,6 +172,7 @@ body {
 
 .highlight {
   background: linear-gradient(120deg, var(--accent), #818cf8);
+   background-clip: var(--accent-glow);   
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }

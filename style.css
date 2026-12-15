@@ -233,7 +233,7 @@ body {
 }
 
 .btn.primary {
-  background: var(--accent);
+  background: var(--surface);
   color: #090d16;
   box-shadow: 0 8px 20px var(--accent-glow);
 }
